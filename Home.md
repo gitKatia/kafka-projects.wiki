@@ -1,1 +1,1 @@
-Welcome to the kafka-projects wiki!
+Welcome to the Kafka wiki!
